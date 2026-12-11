@@ -79,3 +79,10 @@ orca_v2/base/04_ForeArm/HullBack_self_Tapped.stl
 
 # built by scripts/meshcompare/app/install.sh (osacompile); the sources are next to it
 scripts/meshcompare/app/MeshCompare.app
+
+# Generated print plates (3d-print skill)
+output/
+
+# Kai's missions live in ~/Documents/Projects/claude/missions/<repo>/, never in a repo
+.claude/missions/
+MISSION*.md
