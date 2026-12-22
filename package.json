@@ -10,6 +10,7 @@
     "test": "echo \"No tests specified\" && exit 0"
   },
   "dependencies": {
+    "@google-cloud/storage": "^7.16.0",
     "firebase": "^10.7.1",
     "firebase-admin": "^12.0.0",
     "archiver": "^6.0.1",
