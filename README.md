@@ -50,12 +50,12 @@ orca_v2/                          # Current ORCA hand — shared base + variants
     Prints-1100.3mf               # Hand print file (Dynamixel + Feetech plates)
     SiliconeMolds-1100.3mf        # Silicone skin molds
     01_Fingers/*.stl              # STL sources
-    02_Carpals/*.stl              #   (incl. *_Skin_TPU.stl carpal skins)
+    02_Carpals/*.stl
     03_Wrist/*.stl
     04_ForeArm/*.stl
     05_Spools/*.stl
     06_CNC/                       # CNC parts (STEP + drawings)
-    07_Molds/*.stl                # Mold STLs
+    07_Molds/{DP,PP,Carpals,Tools}/*.stl  # Mold STLs
     07_Molds/Compression-Molds.3mf  # Compression molds (alternative to pouring)
     09_Skin/*.stl                 # Finger skin STLs (TPU)
     <section>/step_files/*.step   # STEP sources, named like the STL they belong to
